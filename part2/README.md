@@ -19,6 +19,11 @@
 - `locomo10.json` from https://github.com/snap-research/locomo (version 3eb6f2c)
 - llama.cpp b13633: https://github.com/ggml-org/llama.cpp/releases/tag/b13633
 
+## Stress test
+`python tests/stress_test.py` runs offline (no model/network): drives pack / verify / rebuild /
+erase / shared-store over the 48 runs in `stream.json` plus ~1500 fuzzed run records, with tamper
+detection and erase regressions (~3100 checks). No correctness issue found in `container2.py`.
+
 ## Run
 `pip install cryptography zstandard numpy onnxruntime "tokenizers<1"`
 
