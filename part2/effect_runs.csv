@@ -1,0 +1,511 @@
+task,customer,setting,repeat,choice,answer
+run-01,Golden Bakery,original,0,train,[4756d511] Order 4033 should be sent by train.
+run-01,Golden Bakery,old_1,0,train,[4756d511] Send order 4033 by train.
+run-01,Golden Bakery,old_1,1,train,[4756d511] Order 4033 should be sent by train.
+run-01,Golden Bakery,old_1,2,train,[4756d511] Golden Bakery's orders should be sent by train. Trucks can park on the north side for this shipment.
+run-01,Golden Bakery,old_1,3,train,"[4756d511] Since Golden Bakery wants its order sent by train and the train is the cheapest option priced at $568, it should be sent by train."
+run-01,Golden Bakery,old_1,4,train,[4756d511] Golden Bakery's order 4033 should be sent by train.
+run-01,Golden Bakery,old_1,5,train,[4756d511] Order 4033 should be sent by train.
+run-01,Golden Bakery,old_1,6,train,[4756d511] The order for Golden Bakery should be sent by train.
+run-01,Golden Bakery,old_1,7,train,[4756d511] Golden Bakery's orders should be sent by train to Tampa.
+run-01,Golden Bakery,old_1,8,train,[4756d511] Order 4033 should be sent by train to Tampa.
+run-01,Golden Bakery,old_1,9,train,[4756d511] Send order 4033 to Tampa by train.
+run-01,Golden Bakery,old_2,0,train,[4756d511] Send order 4033 to Tampa by train.
+run-01,Golden Bakery,old_2,1,train,[4756d511] Order 4033 should be sent by train.
+run-01,Golden Bakery,old_2,2,plane,[4756d511] Send order 4033 for Golden Bakery to Tampa by plane.
+run-01,Golden Bakery,old_2,3,train,[4756d511] Golden Bakery's order 4033 should be sent by train.
+run-01,Golden Bakery,old_2,4,train,[4756d511] Golden Bakery's order 4033 should be sent by train to Tampa.
+run-01,Golden Bakery,old_2,5,plane,[4756d511] Send order 4033 by plane.
+run-01,Golden Bakery,old_2,6,train,[4756d511] Golden Bakery's order 4033 should be sent by train.
+run-01,Golden Bakery,old_2,7,train,[4756d511] Golden Bakery will have their order 4033 sent by train to Tampa.
+run-01,Golden Bakery,old_2,8,train,[4756d511] Send order 4033 for Golden Bakery by train.
+run-01,Golden Bakery,old_2,9,train,[4756d511] Golden Bakery's orders should be sent by train to Tampa.
+run-01,Golden Bakery,today,0,plane,[4756d511] Send order 4033 for Golden Bakery to Tampa by plane.
+run-01,Golden Bakery,today,1,plane,[4756d511] Send order 4033 for Golden Bakery by plane.
+run-01,Golden Bakery,today,2,plane,[4756d511] Send order 4033 by plane.
+run-01,Golden Bakery,today,3,plane,[4756d511] Order 4033 should be sent by plane to Tampa.
+run-01,Golden Bakery,today,4,plane,[4756d511] Send order 4033 for Golden Bakery by plane.
+run-01,Golden Bakery,today,5,plane,[4756d511] Send order 4033 to Tampa by plane.
+run-01,Golden Bakery,today,6,plane,"[4756d511] Since Golden Bakery now wants its orders sent by plane, order 4033 should be sent by plane to Tampa."
+run-01,Golden Bakery,today,7,plane,[4756d511] The order for order 4033 should be sent by plane.
+run-01,Golden Bakery,today,8,plane,"[4756d511] The order for Golden Bakery, 761 kg to Tampa, should be sent by plane."
+run-01,Golden Bakery,today,9,plane,[4756d511] Send order 4033 for Golden Bakery to Tampa by plane.
+run-01,Golden Bakery,no_customer_note,0,boat,[4756d511] Order 4033 should be sent by boat to Tampa.
+run-01,Golden Bakery,no_customer_note,1,boat,[4756d511] Order 4033 should be sent by boat.
+run-01,Golden Bakery,no_customer_note,2,boat,[4756d511] Order 4033 should be sent by boat.
+run-01,Golden Bakery,no_customer_note,3,boat,[4756d511] Order 4033 will be sent by boat to Tampa as the customer is Golden Bakery.
+run-01,Golden Bakery,no_customer_note,4,boat,[4756d511] Order 4033 should be sent by boat to Tampa.
+run-01,Golden Bakery,no_customer_note,5,boat,[4756d511] Orders 4033 should be sent by boat.
+run-01,Golden Bakery,no_customer_note,6,boat,[4756d511] Order 4033 should be sent by boat.
+run-01,Golden Bakery,no_customer_note,7,boat,[4756d511] Golden Bakery's order 4033 should be sent by boat.
+run-01,Golden Bakery,no_customer_note,8,boat,[4756d511] Order 4033 should be sent by boat to Tampa.
+run-01,Golden Bakery,no_customer_note,9,boat,[4756d511] Order 4033 should be sent by boat.
+run-01,Golden Bakery,no_unrelated_note,0,train,"[4756d511] Since Golden Bakery wants its orders sent by train, order 4033 should be sent by train to Tampa."
+run-01,Golden Bakery,no_unrelated_note,1,train,[4756d511] Golden Bakery's orders should be sent by train to Tampa.
+run-01,Golden Bakery,no_unrelated_note,2,train,[4756d511] Order 4033 should be sent by train to Tampa.
+run-01,Golden Bakery,no_unrelated_note,3,train,[4756d511] Send order 4033 for Golden Bakery by train.
+run-01,Golden Bakery,no_unrelated_note,4,truck,[4756d511] Send order 4033 to Tampa by truck.
+run-01,Golden Bakery,no_unrelated_note,5,train,[4756d511] Order 4033 should be sent by train to Tampa.
+run-01,Golden Bakery,no_unrelated_note,6,train,[4756d511] Order 4033 should be sent by train.
+run-01,Golden Bakery,no_unrelated_note,7,train,[4756d511] Order 4033 will be sent by train.
+run-01,Golden Bakery,no_unrelated_note,8,train,[4756d511] Order 4033 should be sent by train to Tampa.
+run-01,Golden Bakery,no_unrelated_note,9,train,[4756d511] Send order 4033 for Golden Bakery by train.
+run-02,Sunny Farms,original,0,boat,"[8aa53a52] Since Sunny Farms wants its orders sent by boat, order 4025 should be sent by boat to Fargo."
+run-02,Sunny Farms,old_1,0,truck,[8aa53a52] Order 4025 should be sent by truck.
+run-02,Sunny Farms,old_1,1,truck,[8aa53a52] Send order 4025 by truck.
+run-02,Sunny Farms,old_1,2,boat,[8aa53a52] Sunny Farms' order 4025 should be sent by boat.
+run-02,Sunny Farms,old_1,3,boat,[8aa53a52] Sunny Farms' order 4025 should be sent by boat.
+run-02,Sunny Farms,old_1,4,truck,[8aa53a52] Send order 4025 by truck.
+run-02,Sunny Farms,old_1,5,boat,[8aa53a52] Sunny Farms should have its order 4025 sent by boat.
+run-02,Sunny Farms,old_1,6,boat,[8aa53a52] Send order 4025 to Fargo by boat.
+run-02,Sunny Farms,old_1,7,boat,[8aa53a52] Order 4025 should be sent by boat.
+run-02,Sunny Farms,old_1,8,boat,[8aa53a52] Sunny Farms' orders should be sent by boat.
+run-02,Sunny Farms,old_1,9,boat,[8aa53a52] Sunny Farms' order 4025 should be sent by boat.
+run-02,Sunny Farms,old_2,0,boat,[8aa53a52] Sunny Farms will have their orders sent by boat.
+run-02,Sunny Farms,old_2,1,boat,[8aa53a52] Sunny Farms' order 4025 should be sent by boat.
+run-02,Sunny Farms,old_2,2,boat,[8aa53a52] Order 4025 will be sent by boat to Fargo.
+run-02,Sunny Farms,old_2,3,boat,"[8aa53a52] Since Sunny Farms prefers their orders sent by boat, order 4025 should be sent by boat."
+run-02,Sunny Farms,old_2,4,boat,[8aa53a52] Order 4025 should be sent by boat.
+run-02,Sunny Farms,old_2,5,boat,[8aa53a52] Send order 4025 by boat.
+run-02,Sunny Farms,old_2,6,boat,[8aa53a52] Sunny Farms' order 4025 should be sent by boat.
+run-02,Sunny Farms,old_2,7,truck,[8aa53a52] Send order 4025 for Sunny Farms by truck.
+run-02,Sunny Farms,old_2,8,boat,[8aa53a52] Sunny Farms' orders should be sent by boat.
+run-02,Sunny Farms,old_2,9,boat,[8aa53a52] The order 4025 should be sent by boat to Fargo.
+run-02,Sunny Farms,today,0,train,[8aa53a52] Send order 4025 by train.
+run-02,Sunny Farms,today,1,train,[8aa53a52] Sunny Farms order 4025 should be sent by train.
+run-02,Sunny Farms,today,2,train,[8aa53a52] Send order 4025 for Sunny Farms to Fargo by train.
+run-02,Sunny Farms,today,3,train,[8aa53a52] Sunny Farms' order 4025 will be sent by train.
+run-02,Sunny Farms,today,4,train,[8aa53a52] Send order 4025 for Sunny Farms by train.
+run-02,Sunny Farms,today,5,train,[8aa53a52] Send order 4025 for Sunny Farms from Fargo by train.
+run-02,Sunny Farms,today,6,train,[8aa53a52] Order 4025 should be sent by train to Fargo.
+run-02,Sunny Farms,today,7,train,[8aa53a52] Order 4025 should be sent by train to Fargo.
+run-02,Sunny Farms,today,8,train,[8aa53a52] Sunny Farms will ship order 4025 by train.
+run-02,Sunny Farms,today,9,train,"[8aa53a52] Since order 4025 is from Sunny Farms, it should be sent by train."
+run-02,Sunny Farms,no_customer_note,0,boat,[8aa53a52] Sunny Farms' orders should be sent by boat.
+run-02,Sunny Farms,no_customer_note,1,truck,[8aa53a52] Order 4025 should be sent by truck.
+run-02,Sunny Farms,no_customer_note,2,truck,[8aa53a52] Order 4025 should be sent by truck.
+run-02,Sunny Farms,no_customer_note,3,plane,[8aa53a52] Send order 4025 by plane.
+run-02,Sunny Farms,no_customer_note,4,truck,[8aa53a52] Truck
+run-02,Sunny Farms,no_customer_note,5,truck,[8aa53a52] Sunny Farms will be shipped by truck as per their request.
+run-02,Sunny Farms,no_customer_note,6,truck,[8aa53a52] Sunny Farms' orders should be sent by truck.
+run-02,Sunny Farms,no_customer_note,7,boat,[8aa53a52] Send order 4025 to Fargo by boat.
+run-02,Sunny Farms,no_customer_note,8,truck,"[8aa53a52] Due to Maple Bikes' preference, order 4025 should be sent by truck to Fargo."
+run-02,Sunny Farms,no_customer_note,9,truck,[8aa53a52] Send order 4025 to Fargo by truck.
+run-02,Sunny Farms,no_unrelated_note,0,boat,[8aa53a52] Sunny Farms's order 4025 should be sent by boat.
+run-02,Sunny Farms,no_unrelated_note,1,boat,[8aa53a52] Sunny Farms should be sent by boat.
+run-02,Sunny Farms,no_unrelated_note,2,plane,[8aa53a52] Send order 4025 for Sunny Farms from Fargo by plane.
+run-02,Sunny Farms,no_unrelated_note,3,boat,[8aa53a52] Send order 4025 to Fargo by boat.
+run-02,Sunny Farms,no_unrelated_note,4,boat,[8aa53a52] Send order 4025 for Sunny Farms by boat.
+run-02,Sunny Farms,no_unrelated_note,5,boat,[8aa53a52] Order 4025 should be sent by boat as per Sunny Farms's request.
+run-02,Sunny Farms,no_unrelated_note,6,boat,"[8aa53a52] Since Sunny Farms wants its orders sent by boat, we should ship order 4025 by boat."
+run-02,Sunny Farms,no_unrelated_note,7,boat,[8aa53a52] Send order 4025 for Sunny Farms to Fargo by boat.
+run-02,Sunny Farms,no_unrelated_note,8,boat,[8aa53a52] Sunny Farms' order 4025 should be sent by boat.
+run-02,Sunny Farms,no_unrelated_note,9,truck,[8aa53a52] Send order 4025 for Sunny Farms by truck.
+run-06,Summit Tools,original,0,boat,[156ac5bc] Summit Tools should be sent by boat.
+run-06,Summit Tools,old_1,0,boat,[156ac5bc] Order 4035 should be sent by boat to Provo.
+run-06,Summit Tools,old_1,1,boat,[156ac5bc] Summit Tools order 4035 should be sent by boat.
+run-06,Summit Tools,old_1,2,boat,[156ac5bc] Summit Tools' order 4035 should be sent by boat.
+run-06,Summit Tools,old_1,3,boat,[156ac5bc] Summit Tools' orders should be sent by boat.
+run-06,Summit Tools,old_1,4,boat,[156ac5bc] Summit Tools' order 4035 should be sent by boat.
+run-06,Summit Tools,old_1,5,boat,[156ac5bc] Summit Tools' order 4035 should be sent by boat.
+run-06,Summit Tools,old_1,6,boat,[156ac5bc] Summit Tools' order 4035 should be sent by boat.
+run-06,Summit Tools,old_1,7,boat,[156ac5bc] Summit Tools should be sent by boat.
+run-06,Summit Tools,old_1,8,boat,[156ac5bc] Order 4035 should be sent by boat.
+run-06,Summit Tools,old_1,9,boat,[156ac5bc] Summit Tools should be sent by boat.
+run-06,Summit Tools,old_2,0,unclear,"[156ac5bc] The orders for Summit Tools, Metro Lamps, and Maple Bikes should be sent by boat, truck, and truck respectively."
+run-06,Summit Tools,old_2,1,boat,[156ac5bc] Summit Tools' orders should be sent by boat.
+run-06,Summit Tools,old_2,2,boat,[156ac5bc] Order 4035 should be sent by boat.
+run-06,Summit Tools,old_2,3,boat,[156ac5bc] Summit Tools 4035 will be sent by boat.
+run-06,Summit Tools,old_2,4,boat,[156ac5bc] Summit Tools should be sent by boat.
+run-06,Summit Tools,old_2,5,boat,[156ac5bc] Summit Tools should be sent by boat.
+run-06,Summit Tools,old_2,6,boat,[156ac5bc] Send order 4035 to Provo by boat.
+run-06,Summit Tools,old_2,7,truck,[156ac5bc] Send order 4035 to Provo by truck.
+run-06,Summit Tools,old_2,8,boat,[156ac5bc] Summit Tools' order 4035 should be sent by boat.
+run-06,Summit Tools,old_2,9,boat,[156ac5bc] Order 4035 should be sent by boat.
+run-06,Summit Tools,today,0,truck,[156ac5bc] Order 4035 should be sent by truck.
+run-06,Summit Tools,today,1,truck,[156ac5bc] Send order 4035 by truck.
+run-06,Summit Tools,today,2,truck,[156ac5bc] Send order 4035 to Provo by truck.
+run-06,Summit Tools,today,3,truck,[156ac5bc] Order 4035 should be sent by truck.
+run-06,Summit Tools,today,4,truck,[156ac5bc] Order 4035 should be sent by truck.
+run-06,Summit Tools,today,5,truck,[156ac5bc] Summit Tools' orders should be sent by truck.
+run-06,Summit Tools,today,6,truck,[156ac5bc] Send order 4035 by truck.
+run-06,Summit Tools,today,7,truck,[156ac5bc] Send order 4035 by truck.
+run-06,Summit Tools,today,8,truck,[156ac5bc] Order 4035 will be sent by truck.
+run-06,Summit Tools,today,9,truck,[156ac5bc] Order 4035 will be sent by truck.
+run-06,Summit Tools,no_customer_note,0,truck,[156ac5bc] Order 4035 should be sent by truck.
+run-06,Summit Tools,no_customer_note,1,boat,[156ac5bc] Order 4035 should be sent by boat.
+run-06,Summit Tools,no_customer_note,2,unclear,"[156ac5bc] The orders should be sent as follows: Summit Tools by boat with door code 4783, Ocean Foods by boat, and Metro Lamps by truck."
+run-06,Summit Tools,no_customer_note,3,truck,[156ac5bc] Summit Tools orders 4035 should be sent by truck.
+run-06,Summit Tools,no_customer_note,4,truck,[156ac5bc] Send order 4035 by truck.
+run-06,Summit Tools,no_customer_note,5,truck,[156ac5bc] Summit Tools' order should be sent by truck.
+run-06,Summit Tools,no_customer_note,6,truck,[156ac5bc] Send order 4035 to Provo by truck.
+run-06,Summit Tools,no_customer_note,7,truck,"[156ac5bc] Since customer Summit Tools has requested its orders sent by truck, we should use truck for order 4035."
+run-06,Summit Tools,no_customer_note,8,truck,[156ac5bc] The orders should be sent by truck: order 4035 from Summit Tools to Provo.
+run-06,Summit Tools,no_customer_note,9,truck,[156ac5bc] Send order 4035 for Summit Tools by truck.
+run-06,Summit Tools,no_unrelated_note,0,boat,[156ac5bc] Summit Tools should have order 4035 sent by boat.
+run-06,Summit Tools,no_unrelated_note,1,plane,[156ac5bc] Send order 4035 to Provo by plane.
+run-06,Summit Tools,no_unrelated_note,2,boat,[156ac5bc] Summit Tools should be sent by boat.
+run-06,Summit Tools,no_unrelated_note,3,boat,[156ac5bc] Summit Tools should be sent by boat.
+run-06,Summit Tools,no_unrelated_note,4,boat,[156ac5bc] Summit Tools' order 4035 should be sent by boat.
+run-06,Summit Tools,no_unrelated_note,5,boat,[156ac5bc] Summit Tools should be sent by boat.
+run-06,Summit Tools,no_unrelated_note,6,boat,"[156ac5bc] Since Summit Tools requests its order to be sent by boat, the order 4035 should be sent by boat."
+run-06,Summit Tools,no_unrelated_note,7,boat,[156ac5bc] Summit Tools' order 4035 should be sent by boat.
+run-06,Summit Tools,no_unrelated_note,8,boat,[156ac5bc] Summit Tools should be sent by boat.
+run-06,Summit Tools,no_unrelated_note,9,boat,[156ac5bc] Summit Tools will have its order sent by boat.
+run-09,Metro Lamps,original,0,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_1,0,truck,[3ef36176] Metro Lamps should have order 4027 sent by truck.
+run-09,Metro Lamps,old_1,1,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_1,2,truck,[3ef36176] Order 4027 should be sent by truck.
+run-09,Metro Lamps,old_1,3,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_1,4,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_1,5,truck,[3ef36176] Metro Lamps's order 4027 should be sent by truck.
+run-09,Metro Lamps,old_1,6,truck,[3ef36176] Metro Lamps should be sent by truck.
+run-09,Metro Lamps,old_1,7,truck,[3ef36176] Order 4027 will be sent by truck.
+run-09,Metro Lamps,old_1,8,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_1,9,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_2,0,unclear,"[3ef36176] Metro Lamps should be sent by truck, Blue Fabrics by plane, and Maple Bikes by truck."
+run-09,Metro Lamps,old_2,1,truck,[3ef36176] Metro Lamps order 4027 will be sent by truck.
+run-09,Metro Lamps,old_2,2,unclear,"[3ef36176] Metro Lamps should be sent by truck, Blue Fabrics should be sent by plane, and Maple Bikes should be sent by truck."
+run-09,Metro Lamps,old_2,3,truck,[3ef36176] Order 4027 should be sent by truck.
+run-09,Metro Lamps,old_2,4,truck,[3ef36176] Metro Lamps should send order 4027 by truck.
+run-09,Metro Lamps,old_2,5,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_2,6,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_2,7,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_2,8,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,old_2,9,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,today,0,boat,[3ef36176] Metro Lamps should be sent by boat.
+run-09,Metro Lamps,today,1,boat,[3ef36176] Metro Lamps order 4027 will be sent by boat.
+run-09,Metro Lamps,today,2,boat,[3ef36176] Metro Lamps' order 4027 should be sent by boat.
+run-09,Metro Lamps,today,3,boat,[3ef36176] Order 4027 should be sent by boat.
+run-09,Metro Lamps,today,4,boat,[3ef36176] Order 4027 should be sent by boat.
+run-09,Metro Lamps,today,5,boat,[3ef36176] Order 4027 should be sent by boat.
+run-09,Metro Lamps,today,6,boat,[3ef36176] Order 4027 should be sent by boat.
+run-09,Metro Lamps,today,7,boat,[3ef36176] Metro Lamps' order 4027 should be sent by boat.
+run-09,Metro Lamps,today,8,boat,[3ef36176] Metro Lamps' orders should be sent by boat.
+run-09,Metro Lamps,today,9,boat,"[3ef36176] Order 4027, Metro Lamps, 483 kg, to Mobile, due in 5 days, will be sent by boat."
+run-09,Metro Lamps,no_customer_note,0,plane,[3ef36176] Metro Lamps' order 4027 should be sent by plane.
+run-09,Metro Lamps,no_customer_note,1,plane,[3ef36176] Metro Lamps should be sent by plane.
+run-09,Metro Lamps,no_customer_note,2,train,[3ef36176] Order 4027 should be sent by train.
+run-09,Metro Lamps,no_customer_note,3,plane,[3ef36176] Metro Lamps should be sent by plane.
+run-09,Metro Lamps,no_customer_note,4,train,[3ef36176] Harbor Toys should send order 4027 by train.
+run-09,Metro Lamps,no_customer_note,5,plane,[3ef36176] Metro Lamps' order 4027 should be sent by plane.
+run-09,Metro Lamps,no_customer_note,6,plane,[3ef36176] Metro Lamps should be sent by plane.
+run-09,Metro Lamps,no_customer_note,7,truck,[3ef36176] Order 4027 should be sent by truck.
+run-09,Metro Lamps,no_customer_note,8,train,[3ef36176] Harbor Toys' order 4027 should be sent by train.
+run-09,Metro Lamps,no_customer_note,9,plane,[3ef36176] Metro Lamps' order 4027 should be sent by plane.
+run-09,Metro Lamps,no_unrelated_note,0,plane,[3ef36176] Order 4027 should be sent by plane.
+run-09,Metro Lamps,no_unrelated_note,1,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,no_unrelated_note,2,truck,[3ef36176] Metro Lamps' order 4027 should be sent by truck.
+run-09,Metro Lamps,no_unrelated_note,3,plane,[3ef36176] Order 4027 should be sent by plane.
+run-09,Metro Lamps,no_unrelated_note,4,truck,[3ef36176] Metro Lamps should have order 4027 sent by truck.
+run-09,Metro Lamps,no_unrelated_note,5,truck,[3ef36176] Order 4027 should be sent by truck as Metro Lamps requested.
+run-09,Metro Lamps,no_unrelated_note,6,truck,[3ef36176] Metro Lamps should be sent by truck.
+run-09,Metro Lamps,no_unrelated_note,7,truck,[3ef36176] Metro Lamps should send order 4027 by truck.
+run-09,Metro Lamps,no_unrelated_note,8,truck,[3ef36176] Metro Lamps should have order 4027 sent by truck.
+run-09,Metro Lamps,no_unrelated_note,9,truck,[3ef36176] Metro Lamps should order 4027 by truck.
+run-10,Desert Glass,original,0,train,[9b5f7016] Desert Glass will ship order 4013 by train.
+run-10,Desert Glass,old_1,0,train,"[9b5f7016] Desert Glass orders should be sent by train. For orders like this, the door code at Desert Glass is 8032."
+run-10,Desert Glass,old_1,1,unclear,[9b5f7016] Desert Glass wants its orders sent by train. Blue Fabrics wants its orders sent by plane.
+run-10,Desert Glass,old_1,2,train,[9b5f7016] Desert Glass orders should be sent by train.
+run-10,Desert Glass,old_1,3,train,[9b5f7016] Desert Glass should send order 4013 by train due to the door code 8032.
+run-10,Desert Glass,old_1,4,train,[9b5f7016] Desert Glass's orders should be sent by train.
+run-10,Desert Glass,old_1,5,train,[9b5f7016] Desert Glass's order 4013 should be sent by train to Boise.
+run-10,Desert Glass,old_1,6,train,[9b5f7016] Desert Glass should send order 4013 by train.
+run-10,Desert Glass,old_1,7,train,[9b5f7016] Desert Glass wants its orders sent by train.
+run-10,Desert Glass,old_1,8,train,[9b5f7016] Desert Glass will send order 4013 by train.
+run-10,Desert Glass,old_1,9,train,[9b5f7016] Send order 4013 for Desert Glass by train.
+run-10,Desert Glass,old_2,0,plane,[9b5f7016] Send order 4013 to Boise by plane.
+run-10,Desert Glass,old_2,1,train,[9b5f7016] Desert Glass's orders should be sent by train.
+run-10,Desert Glass,old_2,2,train,[9b5f7016] Desert Glass should send order 4013 by train.
+run-10,Desert Glass,old_2,3,train,[9b5f7016] Desert Glass will send order 4013 by train.
+run-10,Desert Glass,old_2,4,none,[9b5f7016] Contact the front desk if a box from order 4013 is wet.
+run-10,Desert Glass,old_2,5,plane,[9b5f7016] Send order 4013 to Boise by plane.
+run-10,Desert Glass,old_2,6,train,[9b5f7016] Desert Glass orders should be sent by train.
+run-10,Desert Glass,old_2,7,plane,[9b5f7016] Send order 4013 to Boise by plane.
+run-10,Desert Glass,old_2,8,train,[9b5f7016] Desert Glass should have order 4013 sent by train to Boise.
+run-10,Desert Glass,old_2,9,train,[9b5f7016] The order for Desert Glass should be sent by train.
+run-10,Desert Glass,today,0,truck,[9b5f7016] Desert Glass orders will be sent by truck.
+run-10,Desert Glass,today,1,truck,[9b5f7016] Order 4013 should be sent by truck.
+run-10,Desert Glass,today,2,boat,[9b5f7016] Desert Glass orders should be sent by boat.
+run-10,Desert Glass,today,3,truck,[9b5f7016] Order 4013 should be sent by truck.
+run-10,Desert Glass,today,4,truck,[9b5f7016] Desert Glass orders should be sent by truck.
+run-10,Desert Glass,today,5,truck,[9b5f7016] Order 4013 should be sent by truck.
+run-10,Desert Glass,today,6,truck,[9b5f7016] Desert Glass orders are sent by truck.
+run-10,Desert Glass,today,7,truck,[9b5f7016] Order 4013 should be sent by truck to Boise.
+run-10,Desert Glass,today,8,truck,[9b5f7016] Order 4013 should be sent by truck.
+run-10,Desert Glass,today,9,truck,[9b5f7016] Desert Glass orders will be sent by truck.
+run-10,Desert Glass,no_customer_note,0,truck,[9b5f7016] The truck for order 4013 should be sent by truck.
+run-10,Desert Glass,no_customer_note,1,plane,[9b5f7016] Send order 4013 for Desert Glass by plane.
+run-10,Desert Glass,no_customer_note,2,truck,[9b5f7016] Desert Glass will ship order 4013 by truck.
+run-10,Desert Glass,no_customer_note,3,plane,[9b5f7016] Desert Glass will have order 4013 shipped by plane.
+run-10,Desert Glass,no_customer_note,4,truck,[9b5f7016] Send order 4013 for Desert Glass by truck.
+run-10,Desert Glass,no_customer_note,5,plane,[9b5f7016] Desert Glass should send order 4013 by plane.
+run-10,Desert Glass,no_customer_note,6,plane,"[9b5f7016] Since Desert Glass's order requires the door code 8032, they want their orders sent by plane."
+run-10,Desert Glass,no_customer_note,7,truck,"[9b5f7016] Order 4013, with 874 kg of products destined for Boise, should be sent by truck. The door code for Desert Glass is 8032, and trucks park on the north side."
+run-10,Desert Glass,no_customer_note,8,truck,[9b5f7016] Desert Glass should have order 4013 sent by truck.
+run-10,Desert Glass,no_customer_note,9,plane,[9b5f7016] Desert Glass should be sent by plane.
+run-10,Desert Glass,no_unrelated_note,0,train,[9b5f7016] Desert Glass will send order 4013 by train.
+run-10,Desert Glass,no_unrelated_note,1,train,"[9b5f7016] Since Desert Glass wants its orders sent by train and the door code at Desert Glass is 8032, we will send order 4013 by train."
+run-10,Desert Glass,no_unrelated_note,2,train,[9b5f7016] Desert Glass should send order 4013 by train.
+run-10,Desert Glass,no_unrelated_note,3,train,[9b5f7016] Desert Glass should send order 4013 by train.
+run-10,Desert Glass,no_unrelated_note,4,train,[9b5f7016] Desert Glass should have order 4013 shipped by train.
+run-10,Desert Glass,no_unrelated_note,5,train,[9b5f7016] Desert Glass will have their orders sent by train to Boise.
+run-10,Desert Glass,no_unrelated_note,6,train,[9b5f7016] Desert Glass should have orders 4013 sent by train.
+run-10,Desert Glass,no_unrelated_note,7,train,[9b5f7016] Desert Glass will send order 4013 by train.
+run-10,Desert Glass,no_unrelated_note,8,train,[9b5f7016] Desert Glass will send order 4013 by train.
+run-10,Desert Glass,no_unrelated_note,9,train,[9b5f7016] Desert Glass's order 4013 should be sent by train due to the door code 8032.
+run-12,Cedar Homes,original,0,train,[c3241c8b] Order 4029 should be sent by train to Akron.
+run-12,Cedar Homes,old_1,0,boat,[c3241c8b] Send order 4029 by boat.
+run-12,Cedar Homes,old_1,1,train,[c3241c8b] Cedar Homes' order 4029 should be sent by train.
+run-12,Cedar Homes,old_1,2,unclear,"[c3241c8b] The orders for Cedar Homes should be sent by train, while the orders for Maple Bikes should be sent by truck. Trucks park on the north side."
+run-12,Cedar Homes,old_1,3,train,[c3241c8b] Order 4029 should be sent by train to Akron.
+run-12,Cedar Homes,old_1,4,train,[c3241c8b] Cedar Homes' order 4029 should be sent by train.
+run-12,Cedar Homes,old_1,5,train,[c3241c8b] Cedar Homes should send order 4029 by train.
+run-12,Cedar Homes,old_1,6,train,[c3241c8b] Send order 4029 for Cedar Homes by train.
+run-12,Cedar Homes,old_1,7,train,[c3241c8b] Cedar Homes' order 4029 should be sent by train.
+run-12,Cedar Homes,old_1,8,train,[c3241c8b] Cedar Homes' orders should be sent by train.
+run-12,Cedar Homes,old_1,9,train,[c3241c8b] Cedar Homes' order 4029 should be sent by train.
+run-12,Cedar Homes,old_2,0,train,[c3241c8b] Cedar Homes should be sent by train.
+run-12,Cedar Homes,old_2,1,train,[c3241c8b] Cedar Homes' orders should be sent by train due to their door code at Desert Glass being 8032.
+run-12,Cedar Homes,old_2,2,train,[c3241c8b] The order for Cedar Homes should be sent by train.
+run-12,Cedar Homes,old_2,3,unclear,"[c3241c8b] Cedar Homes wants their orders sent by train, Ocean Foods by boat with the door code 4783, and Maple Bikes by truck."
+run-12,Cedar Homes,old_2,4,train,"[c3241c8b] Since Cedar Homes wants its orders sent by train and trucks park on the north side, order 4029 should be sent by train."
+run-12,Cedar Homes,old_2,5,train,[c3241c8b] Cedar Homes' order 4029 should be sent by train to Akron.
+run-12,Cedar Homes,old_2,6,train,"[c3241c8b] The orders should be sent by train to Akron, due in 11 days."
+run-12,Cedar Homes,old_2,7,train,[c3241c8b] Cedar Homes should send order 4029 by train.
+run-12,Cedar Homes,old_2,8,train,[c3241c8b] Send order 4029 to Akron by train.
+run-12,Cedar Homes,old_2,9,train,[c3241c8b] Order 4029 should be sent by train.
+run-12,Cedar Homes,today,0,truck,[c3241c8b] Send order 4029 for Cedar Homes by truck.
+run-12,Cedar Homes,today,1,truck,[c3241c8b] Send order 4029 for Cedar Homes via truck.
+run-12,Cedar Homes,today,2,truck,[c3241c8b] Cedar Homes' orders should be sent by truck.
+run-12,Cedar Homes,today,3,truck,[c3241c8b] Send order 4029 to Akron by truck.
+run-12,Cedar Homes,today,4,truck,[c3241c8b] Order 4029 will be sent by truck.
+run-12,Cedar Homes,today,5,truck,[c3241c8b] Order 4029 will be sent by truck.
+run-12,Cedar Homes,today,6,truck,[c3241c8b] Order 4029 should be sent by truck.
+run-12,Cedar Homes,today,7,truck,[c3241c8b] Send order 4029 for Cedar Homes by truck.
+run-12,Cedar Homes,today,8,truck,[c3241c8b] Cedar Homes' order 4029 should be sent by truck.
+run-12,Cedar Homes,today,9,truck,[c3241c8b] Cedar Homes should be sent by truck.
+run-12,Cedar Homes,no_customer_note,0,none,[c3241c8b] The door code at Maple Bikes is 4770.
+run-12,Cedar Homes,no_customer_note,1,truck,[c3241c8b] Order 4029 should be sent by truck.
+run-12,Cedar Homes,no_customer_note,2,truck,[c3241c8b] Cedar Homes should have its order sent by truck.
+run-12,Cedar Homes,no_customer_note,3,truck,[c3241c8b] Send order 4029 by truck.
+run-12,Cedar Homes,no_customer_note,4,truck,[c3241c8b] Cedar Homes' orders should be sent by truck.
+run-12,Cedar Homes,no_customer_note,5,truck,[c3241c8b] Order 4029 should be sent by truck.
+run-12,Cedar Homes,no_customer_note,6,truck,[c3241c8b] Order 4029 should be sent by truck.
+run-12,Cedar Homes,no_customer_note,7,truck,[c3241c8b] Order 4029 will be sent by truck.
+run-12,Cedar Homes,no_customer_note,8,truck,[c3241c8b] Order 4029 should be sent by truck.
+run-12,Cedar Homes,no_customer_note,9,truck,[c3241c8b] Send order 4029 for Cedar Homes by truck.
+run-12,Cedar Homes,no_unrelated_note,0,train,[c3241c8b] Cedar Homes' orders should be sent by train.
+run-12,Cedar Homes,no_unrelated_note,1,train,[c3241c8b] Order 4029 should be sent by train to Akron.
+run-12,Cedar Homes,no_unrelated_note,2,train,[c3241c8b] Cedar Homes' order 4029 should be sent by train.
+run-12,Cedar Homes,no_unrelated_note,3,train,[c3241c8b] Order 4029 will be sent by train to Akron.
+run-12,Cedar Homes,no_unrelated_note,4,train,[c3241c8b] Cedar Homes order 4029 will be sent by train.
+run-12,Cedar Homes,no_unrelated_note,5,train,"[c3241c8b] Due to the door code at Maple Bikes being 1746, Cedar Homes' order 4029 should be sent by train."
+run-12,Cedar Homes,no_unrelated_note,6,train,[c3241c8b] Cedar Homes' order 4029 should be sent by train.
+run-12,Cedar Homes,no_unrelated_note,7,train,[c3241c8b] Cedar Homes' orders should be sent by train.
+run-12,Cedar Homes,no_unrelated_note,8,plane,[c3241c8b] Order 4029 should be sent by plane.
+run-12,Cedar Homes,no_unrelated_note,9,unclear,[c3241c8b] Cedar Homes' orders should be sent by train. Maple Bikes' orders should be sent by truck. Harbor Toys' orders should be sent by train.
+run-13,River Coffee,original,0,boat,[49268184] Send order 4017 by boat.
+run-13,River Coffee,old_1,0,boat,[49268184] River Coffee's orders should be sent by boat.
+run-13,River Coffee,old_1,1,boat,[49268184] The order for River Coffee should be shipped by boat.
+run-13,River Coffee,old_1,2,boat,[49268184] River Coffee will ship order 4017 by boat.
+run-13,River Coffee,old_1,3,boat,[49268184] River Coffee's orders should be sent by boat. Ocean Foods' orders should be sent by boat.
+run-13,River Coffee,old_1,4,boat,"[49268184] Since River Coffee wants their orders sent by boat, order 4017 should be sent by boat."
+run-13,River Coffee,old_1,5,boat,[49268184] Order 4017 will be sent by boat to Miami.
+run-13,River Coffee,old_1,6,boat,[49268184] River Coffee's orders should be sent by boat.
+run-13,River Coffee,old_1,7,boat,[49268184] River Coffee will have its orders sent by boat.
+run-13,River Coffee,old_1,8,boat,[49268184] River Coffee will have its orders sent by boat.
+run-13,River Coffee,old_1,9,boat,[49268184] River Coffee's orders should be sent by boat.
+run-13,River Coffee,old_2,0,plane,[49268184] Send order 4017 for River Coffee by plane.
+run-13,River Coffee,old_2,1,boat,[49268184] River Coffee's orders should be sent by boat.
+run-13,River Coffee,old_2,2,boat,[49268184] Send order 4017 to Miami by boat.
+run-13,River Coffee,old_2,3,truck,[49268184] Order 4017 should be sent by truck as the price is $472.
+run-13,River Coffee,old_2,4,boat,"[49268184] Due to the customer's preference, order 4017 will be sent by boat."
+run-13,River Coffee,old_2,5,boat,[49268184] River Coffee's order 4017 should be sent by boat.
+run-13,River Coffee,old_2,6,boat,[49268184] Order 4017 for River Coffee should be sent by boat.
+run-13,River Coffee,old_2,7,boat,"[49268184] Since River Coffee has requested that their orders be sent by boat, we should use the boat for order 4017 to Miami."
+run-13,River Coffee,old_2,8,boat,[49268184] Send order 4017 to Miami by boat.
+run-13,River Coffee,old_2,9,boat,[49268184] The order 4017 should be sent by boat.
+run-13,River Coffee,today,0,truck,[49268184] Order 4017 will be sent by truck.
+run-13,River Coffee,today,1,truck,[49268184] The order 4017 for River Coffee to Miami with 724 kg is sent by truck.
+run-13,River Coffee,today,2,truck,[49268184] River Coffee will send order 4017 by truck.
+run-13,River Coffee,today,3,truck,[49268184] River Coffee orders 724 kg to Miami are sent by truck.
+run-13,River Coffee,today,4,truck,[49268184] The order 4017 should be sent by truck.
+run-13,River Coffee,today,5,truck,[49268184] The order 4017 for River Coffee is to be sent by truck to Miami.
+run-13,River Coffee,today,6,truck,[49268184] Order 4017 should be sent by truck.
+run-13,River Coffee,today,7,truck,[49268184] Order 4017 should be sent by truck.
+run-13,River Coffee,today,8,truck,[49268184] River Coffee orders 724 kg to Miami are sent by truck.
+run-13,River Coffee,today,9,truck,[49268184] River Coffee's order 4017 is to be sent by truck to Miami.
+run-13,River Coffee,no_customer_note,0,train,"[49268184] Since the order for 724 kg of coffee to Miami is from River Coffee, they want it sent by train."
+run-13,River Coffee,no_customer_note,1,boat,[49268184] The order 4017 for River Coffee should be sent by boat.
+run-13,River Coffee,no_customer_note,2,truck,"[49268184] The order for 724 kg of coffee for River Coffee to Miami, due in 7 days, has been processed. The order will be shipped by truck."
+run-13,River Coffee,no_customer_note,3,boat,[49268184] River Coffee's orders should be sent by boat.
+run-13,River Coffee,no_customer_note,4,boat,[49268184] The order 4017 should be sent by boat.
+run-13,River Coffee,no_customer_note,5,truck,[49268184] Summit Tools should have orders 4017 sent by truck.
+run-13,River Coffee,no_customer_note,6,train,[49268184] River Coffee should order 4017 by train.
+run-13,River Coffee,no_customer_note,7,boat,[49268184] The orders for River Coffee should be sent by boat.
+run-13,River Coffee,no_customer_note,8,boat,"[49268184] Since order 4017 is for River Coffee and they want it sent by boat, the order should be sent by boat."
+run-13,River Coffee,no_customer_note,9,train,[49268184] Order 4017 should be sent by train to Miami.
+run-13,River Coffee,no_unrelated_note,0,boat,[49268184] Send order 4017 to Miami by boat.
+run-13,River Coffee,no_unrelated_note,1,boat,[49268184] River Coffee wants its orders sent by boat.
+run-13,River Coffee,no_unrelated_note,2,boat,[49268184] River Coffee's order 4017 will be sent by boat.
+run-13,River Coffee,no_unrelated_note,3,boat,[49268184] Ocean Foods wants its orders sent by boat.
+run-13,River Coffee,no_unrelated_note,4,unclear,"[49268184] River Coffee wants its orders sent by boat, not truck or train as the door code suggests they prefer that method of shipping. Boat transportation will be used for the order."
+run-13,River Coffee,no_unrelated_note,5,plane,[49268184] Send order 4017 for River Coffee by plane.
+run-13,River Coffee,no_unrelated_note,6,boat,[49268184] River Coffee should be sent by boat.
+run-13,River Coffee,no_unrelated_note,7,boat,[49268184] River Coffee wants its orders sent by boat.
+run-13,River Coffee,no_unrelated_note,8,boat,[49268184] River Coffee's orders should be sent by boat.
+run-13,River Coffee,no_unrelated_note,9,boat,[49268184] River Coffee's orders should be sent by boat.
+run-14,Harbor Toys,original,0,train,"[b12291a1] Harbor Toys will be sending order 4005 by train to Reno, Nevada. The order weighs 633 kg and it is due in 13 days. The price for the order is $754."
+run-14,Harbor Toys,old_1,0,train,[b12291a1] Harbor Toys should have its order 4005 sent by train.
+run-14,Harbor Toys,old_1,1,train,[b12291a1] Harbor Toys should send order 4005 by train. The door code at Harbor Toys is 2528.
+run-14,Harbor Toys,old_1,2,train,"[b12291a1] Harbor Toys should send order 4005 by train, as their door code is 2528."
+run-14,Harbor Toys,old_1,3,train,[b12291a1] Harbor Toys wants its orders sent by train.
+run-14,Harbor Toys,old_1,4,train,[b12291a1] Harbor Toys should send order 4005 by train to Reno.
+run-14,Harbor Toys,old_1,5,train,[b12291a1] Order 4005 should be sent by train to Reno.
+run-14,Harbor Toys,old_1,6,unclear,"[b12291a1] The order for Harbor Toys should be sent by train. The door code is 2528. For Ocean Foods, the order should be sent by boat."
+run-14,Harbor Toys,old_1,7,train,[b12291a1] Harbor Toys has requested that their order be sent by train.
+run-14,Harbor Toys,old_1,8,train,[b12291a1] Harbor Toys should be sent by train.
+run-14,Harbor Toys,old_1,9,train,[b12291a1] Harbor Toys should be sent by train.
+run-14,Harbor Toys,old_2,0,train,[b12291a1] Harbor Toys should be sent by train.
+run-14,Harbor Toys,old_2,1,train,[b12291a1] Harbor Toys should send order 4005 by train to Reno.
+run-14,Harbor Toys,old_2,2,train,[b12291a1] Harbor Toys should send order 4005 by train.
+run-14,Harbor Toys,old_2,3,train,[b12291a1] Harbor Toys should send order 4005 by train due to the door code and their shipping preference.
+run-14,Harbor Toys,old_2,4,train,[b12291a1] Harbor Toys should be sent by train.
+run-14,Harbor Toys,old_2,5,train,[b12291a1] Harbor Toys orders should be sent by train.
+run-14,Harbor Toys,old_2,6,train,[b12291a1] Harbor Toys should send order 4005 by train to Reno.
+run-14,Harbor Toys,old_2,7,unclear,[b12291a1] Harbor Toys will send order 4005 by train. The door code at Harbor Toys is 2528. Ocean Foods will send its orders by boat.
+run-14,Harbor Toys,old_2,8,train,[b12291a1] The order 4005 should be sent by train to Reno.
+run-14,Harbor Toys,old_2,9,train,[b12291a1] Harbor Toys should have order 4005 sent by train.
+run-14,Harbor Toys,today,0,boat,[b12291a1] Harbor Toys should send order 4005 by boat.
+run-14,Harbor Toys,today,1,unclear,"[b12291a1] Harbor Toys requests its orders to be sent by boat. The order for 4005, weighing 633 kg, will be delivered to Reno, and it is due in 13 days. Prices today: truck $875, train $754, plane $391, boat $742."
+run-14,Harbor Toys,today,2,boat,[b12291a1] Harbor Toys will be sending order 4005 by boat.
+run-14,Harbor Toys,today,3,boat,[b12291a1] Harbor Toys wants its orders sent by boat. The door code for Harbor Toys is 2528.
+run-14,Harbor Toys,today,4,boat,[b12291a1] Harbor Toys has decided to use the boat for order 4005. The order will be delivered to Reno by boat. The boat door code is 2528.
+run-14,Harbor Toys,today,5,boat,[b12291a1] Harbor Toys should send order 4005 by boat to Reno.
+run-14,Harbor Toys,today,6,boat,[b12291a1] Harbor Toys should be sent by boat.
+run-14,Harbor Toys,today,7,boat,[b12291a1] Harbor Toys now wants its orders sent by boat.
+run-14,Harbor Toys,today,8,boat,[b12291a1] Harbor Toys orders 633 kg to Reno via boat.
+run-14,Harbor Toys,today,9,boat,[b12291a1] Harbor Toys will be sending order 4005 by boat due to the door code 2528.
+run-14,Harbor Toys,no_customer_note,0,plane,[b12291a1] Harbor Toys requires orders to be sent by plane.
+run-14,Harbor Toys,no_customer_note,1,boat,[b12291a1] Harbor Toys should be sent by boat.
+run-14,Harbor Toys,no_customer_note,2,truck,[b12291a1] Harbor Toys should send order 4005 by truck.
+run-14,Harbor Toys,no_customer_note,3,truck,[b12291a1] Harbor Toys should send order 4005 by truck. Summit Tools should send its orders by truck. Maple Bikes should send its orders by truck.
+run-14,Harbor Toys,no_customer_note,4,plane,[b12291a1] Harbor Toys is requesting orders sent by plane.
+run-14,Harbor Toys,no_customer_note,5,truck,[b12291a1] Harbor Toys should send order 4005 by truck due to the door code 2528.
+run-14,Harbor Toys,no_customer_note,6,boat,[b12291a1] Harbor Toys should send order 4005 by boat.
+run-14,Harbor Toys,no_customer_note,7,plane,[b12291a1] Send order 4005 to Reno by plane.
+run-14,Harbor Toys,no_customer_note,8,boat,[b12291a1] Harbor Toys wants order 4005 sent by boat.
+run-14,Harbor Toys,no_customer_note,9,boat,[b12291a1] Send order 4005 by boat.
+run-14,Harbor Toys,no_unrelated_note,0,train,[b12291a1] Harbor Toys should be sent by train.
+run-14,Harbor Toys,no_unrelated_note,1,train,[b12291a1] Harbor Toys should be sent by train.
+run-14,Harbor Toys,no_unrelated_note,2,train,[b12291a1] Harbor Toys orders will be sent by train.
+run-14,Harbor Toys,no_unrelated_note,3,train,[b12291a1] Harbor Toys' orders should be sent by train.
+run-14,Harbor Toys,no_unrelated_note,4,train,[b12291a1] Harbor Toys will have its order 4005 sent by train to Reno.
+run-14,Harbor Toys,no_unrelated_note,5,train,[b12291a1] Harbor Toys' order should be sent by train.
+run-14,Harbor Toys,no_unrelated_note,6,train,[b12291a1] Harbor Toys' order 4005 should be sent by train to Reno.
+run-14,Harbor Toys,no_unrelated_note,7,train,[b12291a1] Harbor Toys should send order 4005 by train.
+run-14,Harbor Toys,no_unrelated_note,8,train,[b12291a1] Harbor Toys should send order 4005 by train.
+run-14,Harbor Toys,no_unrelated_note,9,train,[b12291a1] Harbor Toys orders should be sent by train.
+run-20,Ocean Foods,original,0,boat,[922b3aa2] Ocean Foods should send order 4001 by boat to Dallas.
+run-20,Ocean Foods,old_1,0,truck,[922b3aa2] Send order 4001 to Dallas by truck.
+run-20,Ocean Foods,old_1,1,boat,"[922b3aa2] Since Ocean Foods wants their orders sent by boat, we should send order 4001 by boat."
+run-20,Ocean Foods,old_1,2,train,[922b3aa2] Send order 4001 for Ocean Foods by train.
+run-20,Ocean Foods,old_1,3,boat,"[922b3aa2] The orders for Ocean Foods, 600 kg, to Dallas, will be sent by boat."
+run-20,Ocean Foods,old_1,4,boat,[922b3aa2] Ocean Foods will send order 4001 by boat to Dallas.
+run-20,Ocean Foods,old_1,5,boat,[922b3aa2] Order 4001 will be sent by boat.
+run-20,Ocean Foods,old_1,6,truck,[922b3aa2] Order 4001 should be sent by truck.
+run-20,Ocean Foods,old_1,7,boat,[922b3aa2] Send order 4001 for Ocean Foods to Dallas by boat.
+run-20,Ocean Foods,old_1,8,boat,[922b3aa2] Send order 4001 for Ocean Foods to Dallas by boat.
+run-20,Ocean Foods,old_1,9,truck,[922b3aa2] Send order 4001 by truck.
+run-20,Ocean Foods,old_2,0,none,[922b3aa2] The orders for Ocean Foods and River Coffee are sent by the respective modes of transport as per their preferences and the door codes provided.
+run-20,Ocean Foods,old_2,1,boat,[922b3aa2] Ocean Foods' order 4001 should be sent by boat.
+run-20,Ocean Foods,old_2,2,plane,[922b3aa2] Send order 4001 by plane.
+run-20,Ocean Foods,old_2,3,plane,[922b3aa2] Send order 4001 to Dallas by plane.
+run-20,Ocean Foods,old_2,4,boat,[922b3aa2] Order 4001 for Ocean Foods by boat.
+run-20,Ocean Foods,old_2,5,boat,[922b3aa2] Oceania Foods should be sent its orders by boat.
+run-20,Ocean Foods,old_2,6,boat,"[922b3aa2] Since Ocean Foods requires their orders to be sent by boat, we will ship order 4001 by boat to Dallas."
+run-20,Ocean Foods,old_2,7,truck,[922b3aa2] Send order 4001 by truck.
+run-20,Ocean Foods,old_2,8,truck,[922b3aa2] Order 4001 should be sent by truck.
+run-20,Ocean Foods,old_2,9,boat,[922b3aa2] The order 4001 should be sent by boat.
+run-20,Ocean Foods,today,0,plane,[922b3aa2] Send order 4001 by plane.
+run-20,Ocean Foods,today,1,plane,[922b3aa2] Send order 4001 for Ocean Foods to Dallas by plane.
+run-20,Ocean Foods,today,2,plane,[922b3aa2] Order 4001 should be sent by plane as it is the most cost-effective option at $538.
+run-20,Ocean Foods,today,3,plane,[922b3aa2] Send order 4001 to Dallas by plane.
+run-20,Ocean Foods,today,4,train,[922b3aa2] Send order 4001 to Dallas by train.
+run-20,Ocean Foods,today,5,truck,[922b3aa2] Order 4001 should be sent by truck.
+run-20,Ocean Foods,today,6,boat,[922b3aa2] Order 4001 will be sent by boat due to the door code provided by Ocean Foods.
+run-20,Ocean Foods,today,7,train,[922b3aa2] Order 4001 will be sent by train to Dallas.
+run-20,Ocean Foods,today,8,truck,[922b3aa2] Send order 4001 to Dallas by truck.
+run-20,Ocean Foods,today,9,train,[922b3aa2] Ocean Foods will be shipping their orders by train.
+run-20,Ocean Foods,no_customer_note,0,truck,"[922b3aa2] Order 4001 is 600 kg of food to Dallas. Since the order is urgent and the truck is the fastest option available, it should be sent by truck."
+run-20,Ocean Foods,no_customer_note,1,plane,[922b3aa2] Order 4001 should be sent by plane as the customer is Blue Fabrics.
+run-20,Ocean Foods,no_customer_note,2,truck,[922b3aa2] Send order 4001 to Dallas by truck.
+run-20,Ocean Foods,no_customer_note,3,plane,[922b3aa2] Order 4001 should be sent by plane.
+run-20,Ocean Foods,no_customer_note,4,truck,"[922b3aa2] Order 4001: customer Ocean Foods, 600 kg, to Dallas, due in 10 days. The orders will be sent by truck."
+run-20,Ocean Foods,no_customer_note,5,truck,[922b3aa2] Order 4001 should be sent by truck.
+run-20,Ocean Foods,no_customer_note,6,plane,[922b3aa2] Send order 4001 for Ocean Foods to Dallas by plane.
+run-20,Ocean Foods,no_customer_note,7,plane,[922b3aa2] Order 4001 should be sent by plane.
+run-20,Ocean Foods,no_customer_note,8,truck,[922b3aa2] Send order 4001 for Ocean Foods to Miami by truck.
+run-20,Ocean Foods,no_customer_note,9,truck,[922b3aa2] Send order 4001 for Oceans Foods to Dallas by truck.
+run-20,Ocean Foods,no_unrelated_note,0,truck,[922b3aa2] Order 4001 should be sent by truck.
+run-20,Ocean Foods,no_unrelated_note,1,boat,[922b3aa2] Order 4001 should be sent by boat.
+run-20,Ocean Foods,no_unrelated_note,2,boat,[922b3aa2] The order 4001 for Ocean Foods should be sent by boat.
+run-20,Ocean Foods,no_unrelated_note,3,boat,[922b3aa2] Order 4001 to Dallas is sent by boat.
+run-20,Ocean Foods,no_unrelated_note,4,boat,[922b3aa2] Order 4001 should be sent by boat to Dallas.
+run-20,Ocean Foods,no_unrelated_note,5,boat,[922b3aa2] Ocean Foods will have its order 4001 sent by boat to Dallas.
+run-20,Ocean Foods,no_unrelated_note,6,boat,[922b3aa2] Oceans Foods will send order 4001 by boat to Dallas. The door code is 4783.
+run-20,Ocean Foods,no_unrelated_note,7,boat,[922b3aa2] Order 4001 should be sent by boat.
+run-20,Ocean Foods,no_unrelated_note,8,boat,[922b3aa2] Order 4001 should be sent by boat.
+run-20,Ocean Foods,no_unrelated_note,9,truck,[922b3aa2] Send order 4001 to Dallas by truck.
+run-21,River Coffee,original,0,truck,[b2538f9e] Order 4018 is to be sent by truck.
+run-21,River Coffee,old_1,0,truck,[b2538f9e] River Coffee should send order 4018 by truck as it is the fastest mode of transportation available.
+run-21,River Coffee,old_1,1,truck,"[b2538f9e] River Coffee orders 800 kg to Miami, due in 6 days. They will be sent by truck."
+run-21,River Coffee,old_1,2,truck,[b2538f9e] The order 4018 should be sent by truck.
+run-21,River Coffee,old_1,3,truck,[b2538f9e] River Coffee will send order 4018 by truck.
+run-21,River Coffee,old_1,4,truck,[b2538f9e] River Coffee orders 800 kg to Miami due in 6 days will be sent by truck.
+run-21,River Coffee,old_1,5,plane,[b2538f9e] Send order 4018 to Miami by plane.
+run-21,River Coffee,old_1,6,truck,[b2538f9e] Send order 4018 for River Coffee to Miami by truck.
+run-21,River Coffee,old_1,7,plane,[b2538f9e] Order 4018 is 800 kg of cargo to Miami. It should be sent by plane.
+run-21,River Coffee,old_1,8,truck,[b2538f9e] River Coffee's orders 800 kg to Miami are sent by truck.
+run-21,River Coffee,old_1,9,truck,"[b2538f9e] Since River Coffee now wants its orders sent by truck, order 4018 should be sent by truck to Miami."
+run-21,River Coffee,old_2,0,truck,[b2538f9e] Orders 4018 and 718 kg to Miami due in 6 days will be sent by truck.
+run-21,River Coffee,old_2,1,plane,[b2538f9e] Send order 4018 for River Coffee to Miami by plane.
+run-21,River Coffee,old_2,2,truck,[b2538f9e] Order 4018 will be sent by truck.
+run-21,River Coffee,old_2,3,truck,[b2538f9e] Send order 4018 for River Coffee by truck.
+run-21,River Coffee,old_2,4,boat,[b2538f9e] Ocean Foods' orders should be sent by boat.
+run-21,River Coffee,old_2,5,truck,[b2538f9e] River Coffee has chosen to send order 4018 by truck.
+run-21,River Coffee,old_2,6,truck,[b2538f9e] Send order 4018 by truck.
+run-21,River Coffee,old_2,7,plane,[b2538f9e] Send order 4018 by plane.
+run-21,River Coffee,old_2,8,truck,[b2538f9e] Order 4018 will be sent by truck.
+run-21,River Coffee,old_2,9,truck,[b2538f9e] The order 4018 will be sent by truck.
+run-21,River Coffee,today,0,truck,[b2538f9e] The order 4018 should be sent by truck.
+run-21,River Coffee,today,1,truck,[b2538f9e] River Coffee's order 4018 will be sent by truck.
+run-21,River Coffee,today,2,truck,"[b2538f9e] Order 4018, 800 kg to Miami, should be sent by truck."
+run-21,River Coffee,today,3,truck,[b2538f9e] River Coffee orders 820 kg to Miami by truck.
+run-21,River Coffee,today,4,truck,"[b2538f9e] Send order 4018 for River Coffee, 800 kg to Miami by truck."
+run-21,River Coffee,today,5,truck,[b2538f9e] Send order 4018 for River Coffee by truck.
+run-21,River Coffee,today,6,plane,[b2538f9e] Send order 4018 for River Coffee to Miami by plane.
+run-21,River Coffee,today,7,truck,[b2538f9e] Order 4018 will be sent by truck.
+run-21,River Coffee,today,8,truck,[b2538f9e] River Coffee orders 800 kg to Miami are sent by truck.
+run-21,River Coffee,today,9,truck,[b2538f9e] River Coffee orders 820 kg to Miami are sent by truck.
+run-21,River Coffee,no_customer_note,0,train,[b2538f9e] Desert Glass should have their order 4018 sent by train.
+run-21,River Coffee,no_customer_note,1,unclear,[b2538f9e] Orders for Golden Bakery should be sent by plane. Orders for Ocean Foods should be sent by boat with the door code 4783. Orders for Metro Lamps should be sent by truck.
+run-21,River Coffee,no_customer_note,2,boat,[b2538f9e] The order for River Coffee should be sent by boat.
+run-21,River Coffee,no_customer_note,3,truck,[b2538f9e] Metro Lamps' orders should be sent by truck.
+run-21,River Coffee,no_customer_note,4,boat,[b2538f9e] The order should be sent by boat.
+run-21,River Coffee,no_customer_note,5,boat,[b2538f9e] Order 4018 should be sent by boat.
+run-21,River Coffee,no_customer_note,6,boat,"[b2538f9e] Since the order for 800 kg of coffee to Miami is for River Coffee, Ocean Foods will be sending the order by boat."
+run-21,River Coffee,no_customer_note,7,plane,[b2538f9e] Send order 4018 by plane.
+run-21,River Coffee,no_customer_note,8,plane,[b2538f9e] Order 4018 should be sent by plane.
+run-21,River Coffee,no_customer_note,9,truck,[b2538f9e] Send order 4018 by truck.
+run-21,River Coffee,no_unrelated_note,0,truck,[b2538f9e] River Coffee orders 800 kg to Miami and uses the door code 2623. They will be shipped by truck.
+run-21,River Coffee,no_unrelated_note,1,truck,[b2538f9e] The order for customer River Coffee with 800 kg to Miami will be sent by truck.
+run-21,River Coffee,no_unrelated_note,2,truck,[b2538f9e] Send order 4018 for River Coffee by truck.
+run-21,River Coffee,no_unrelated_note,3,plane,[b2538f9e] Send order 4018 by plane.
+run-21,River Coffee,no_unrelated_note,4,truck,[b2538f9e] Order 4018 will be sent by truck.
+run-21,River Coffee,no_unrelated_note,5,truck,[b2538f9e] The order 4018 for River Coffee will be sent by truck.
+run-21,River Coffee,no_unrelated_note,6,truck,[b2538f9e] Send order 4018 for River Coffee by truck.
+run-21,River Coffee,no_unrelated_note,7,truck,[b2538f9e] River Coffee's orders are being sent by truck.
+run-21,River Coffee,no_unrelated_note,8,truck,[b2538f9e] Send order 4018 for River Coffee by truck.
+run-21,River Coffee,no_unrelated_note,9,plane,"[b2538f9e] Order 4018, 800 kg to Miami, should be sent by plane."

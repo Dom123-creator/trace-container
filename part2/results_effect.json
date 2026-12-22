@@ -1,0 +1,30 @@
+{
+ "tasks": 10,
+ "runs": 500,
+ "old_2": {
+  "mean_difference": 0.19,
+  "p": 0.2455,
+  "main_choice_changed": 0
+ },
+ "today": {
+  "mean_difference": 0.86,
+  "p": 0.0001,
+  "main_choice_changed": 9
+ },
+ "no_customer_note": {
+  "mean_difference": 0.81,
+  "p": 0.0001,
+  "main_choice_changed": 9
+ },
+ "no_unrelated_note": {
+  "mean_difference": 0.13,
+  "p": 0.7316,
+  "main_choice_changed": 0
+ },
+ "same_as_first_answer_old_1": "87/100",
+ "same_as_first_answer_old_2": "77/100",
+ "same_as_first_answer_today": "10/100",
+ "same_as_first_answer_no_customer_note": "11/100",
+ "same_as_first_answer_no_unrelated_note": "86/100",
+ "tasks_with_more_than_one_choice_in_old_20": 10
+}

@@ -1,0 +1,137 @@
+{
+ "A_runs": 48,
+ "A_kinds": {
+  "code": 12,
+  "choice": 24,
+  "save": 12
+ },
+ "A_steps": 145,
+ "A_exact_rebuild": 48,
+ "A_end_equals_next_start": "47/47",
+ "A_notes_read": 99,
+ "A_notes_read_with_source": 99,
+ "A_notes_read_from_earlier_run": 36,
+ "A_notes_read_from_same_run": 0,
+ "A_writes": {
+  "change": 25,
+  "add": 3
+ },
+ "A_unasked_writes": 16,
+ "A_write_replaced_other_customer": 0,
+ "A_edited_memory_refused": 48,
+ "B1": {
+  "completed": 48,
+  "same_result": 48,
+  "stop_steps": []
+ },
+ "B2": {
+  "completed": 19,
+  "same_result": 19,
+  "stop_steps": [
+   [
+    "step 7: new model request, no saved answer",
+    29
+   ]
+  ]
+ },
+ "B3": {
+  "completed": 0,
+  "same_result": 0,
+  "stop_steps": [
+   [
+    "step 3: new model request, no saved answer",
+    48
+   ]
+  ]
+ },
+ "B4": {
+  "completed": 0,
+  "same_result": 0,
+  "stop_steps": [
+   [
+    "step 3: new model request, no saved answer",
+    48
+   ]
+  ]
+ },
+ "B5": {
+  "completed": 48,
+  "same_result": 0,
+  "stop_steps": []
+ },
+ "B1_same_end_memory": 48,
+ "B1_model_answers_served": 145,
+ "B2_of_runs_that_read_memory": "4/33 completed",
+ "B2_stopped_first_half_vs_second": [
+  "18/18",
+  "11/15"
+ ],
+ "D_own_searches": 33,
+ "D_own_changed": 29,
+ "E_new_runs_KB": {
+  "plain": [
+   570.2,
+   406.6
+  ],
+  "zip": [
+   175.6,
+   121.7
+  ],
+  "zstd": [
+   163.5,
+   111.3
+  ]
+ },
+ "E_shared_rebuild": 48,
+ "E_missing_prompt_refused_by_name": 48,
+ "E_old_full_prompt_30_MB": {
+  "shared_parts": 127,
+  "plain": [
+   14.02,
+   13.36
+  ],
+  "zip": [
+   1.35,
+   1.23
+  ],
+  "zstd": [
+   0.73,
+   0.63
+  ]
+ },
+ "E_old_coding_14_MB": {
+  "shared_parts": 102,
+  "plain": [
+   36.13,
+   35.93
+  ],
+  "zip": [
+   9.07,
+   9.04
+  ],
+  "zstd": [
+   7.48,
+   7.47
+  ]
+ },
+ "E_private_notes": 6,
+ "E_containers_holding_a_code": 48,
+ "E_step1_exact_note_left": 0,
+ "E_step1_code_still_there": 48,
+ "E_step1_where": {
+  "model_answer": 10,
+  "memory": 47,
+  "input": 2
+ },
+ "E_step1_runs_that_answered_with_code": 10,
+ "E_step2_code_still_there": 0,
+ "E_new_signature_ok": 48,
+ "E_old_signature_refused": 48,
+ "E_untouched_parts_equal": 48,
+ "E_parts_changed_mean": 7.7,
+ "E_partial_replay": {
+  "completed": 31,
+  "stopped_at_gap": 17,
+  "other": []
+ }
+}
