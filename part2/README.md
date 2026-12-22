@@ -24,6 +24,18 @@
 erase / shared-store over the 48 runs in `stream.json` plus ~1500 fuzzed run records, with tamper
 detection and erase regressions (~3100 checks). No correctness issue found in `container2.py`.
 
+### Not affected by the part 1 dedup-key collision
+Part 1's `container.py` had a bug (now fixed): its `Packer.part` keyed stored *strings* as `v` but
+stored *nodes* as `'\0'+compact(v)`, so a string value equal to `'\0'`+a node's compact form shared a
+part slot and made an otherwise-valid trace fail to round-trip. `container2.py` is immune by design —
+it has no string-vs-node key at all. Every part is content-addressed by
+`pid(p) = sha(salt + '\0' + text)[:32]` over a `{salt, text}` record, so two parts collide only if their
+salted text hashes collide (cryptographically negligible), and the two kinds of value that collided in
+part 1 don't exist here: parts always hold plain text, never encoded nodes. The salt also means an
+id left behind after `erase` can't be used to guess the original text, and the same text gets the same
+id across runs that share a store (which is what makes the shared-store dedup in part E work). The
+stress test confirms this holds across the 48 real runs and the fuzzed records.
+
 ## Run
 `pip install cryptography zstandard numpy onnxruntime "tokenizers<1"`
 
